@@ -1,5 +1,5 @@
 # Mugesh_Dev
-<h1 align="center">Hi 👋, I'm YOUR NAME</h1>
+<h1 align="center">Hi 👋, I'm Mugesh</h1>
 <h3 align="center">Full Stack Developer | Building scalable web apps 🚀</h3>
 
 <p align="center">
@@ -56,15 +56,13 @@
 
 <h2>🌐 Connect With Me</h2>
 <p>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">
+  <a href="www.linkedin.com/in/
+mugesh-r-467547317
+">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:your-email@example.com">
+  <a href="mailto:mugiraj46@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://your-portfolio.com">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
 </p>
 
-<p align="center">⭐ Thanks for visiting my profile!</p>
